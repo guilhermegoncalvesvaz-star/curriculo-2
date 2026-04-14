@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Currículo - Guilherme Gonçalves Vaz</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f0f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 900px;
+            margin: auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #7f8c8d;
+        }
+
+        .section-title {
+            font-size: 24px;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+        }
+
+        .experience-item, .education-item, .skills-item, .languages-item {
+            margin-bottom: 20px;
+        }
+
+        .experience-item h3, .education-item h3, .skills-item h3, .languages-item h3 {
+            font-size: 20px;
+            color: #2980b9;
+            margin-bottom: 5px;
+        }
+
+        .experience-item p, .education-item p, .skills-item p, .languages-item p {
+            font-size: 16px;
+            color: #7f8c8d;
+            margin: 5px 0;
+        }
+
+        .experience-item p strong, .education-item p strong, .skills-item p strong, .languages-item p strong {
+            color: #34495e;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            border-top: 2px solid #ecf0f1;
+            padding-top: 20px;
+        }
+
+        .contact-info div {
+            font-size: 16px;
+            color: #7f8c8d;
+        }
+
+        .contact-info div a {
+            color: #3498db;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-info div a:hover {
+            color: #2980b9;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 90%;
+                padding: 20px;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .contact-info div {
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Guilherme Gonçalves Vaz</h1>
+            <p>Desenvolvedor Web | Frontend & Backend</p>
+        </header>
+
+        <!-- Seção de Experiência -->
+        <section class="experience">
+            <div class="section-title">Experiência Profissional</div>
+            <div class="experience-item">
+                <h3>Desenvolvedor Frontend - Empresa XYZ</h3>
+                <p><strong>Período:</strong> Janeiro 2020 - Presente</p>
+                <p>Desenvolvimento de interfaces de usuário responsivas e interativas utilizando HTML, CSS, JavaScript, e frameworks como React.</p>
+            </div>
+            <div class="experience-item">
+                <h3>Desenvolvedor Backend - Empresa ABC</h3>
+                <p><strong>Período:</strong> Março 2018 - Dezembro 2019</p>
+                <p>Desenvolvimento de sistemas backend utilizando Node.js, Express e bancos de dados SQL.</p>
+            </div>
+        </section>
+
+        <!-- Seção de Educação -->
+        <section class="education">
+            <div class="section-title">Educação</div>
+            <div class="education-item">
+                <h3>Bacharelado em Ciência da Computação</h3>
+                <p><strong>Instituição:</strong> Universidade XYZ</p>
+                <p><strong>Período:</strong> 2014 - 2018</p>
+            </div>
+        </section>
+
+        <!-- Seção de Habilidades -->
+        <section class="skills">
+            <div class="section-title">Habilidades</div>
+            <div class="skills-item">
+                <h3>Frontend</h3>
+                <p>HTML, CSS, JavaScript, React, Vue.js, Bootstrap</p>
+            </div>
+            <div class="skills-item">
+                <h3>Backend</h3>
+                <p>Node.js, Express, MongoDB, PostgreSQL</p>
+            </div>
+            <div class="skills-item">
+                <h3>DevOps</h3>
+                <p>Docker, Git, AWS, CI/CD</p>
+            </div>
+        </section>
+
+        <!-- Seção de Idiomas -->
+        <section class="languages">
+            <div class="section-title">Idiomas</div>
+            <div class="languages-item">
+                <h3>Português</h3>
+                <p>Fluente</p>
+            </div>
+            <div class="languages-item">
+                <h3>Inglês</h3>
+                <p>Avançado</p>
+            </div>
+        </section>
+
+        <!-- Seção de Contato -->
+        <section class="contact-info">
+            <div>
+                <strong>Email:</strong> <a href="mailto:guilhermegoncalvesvaz99@gmail.com">guilhermegoncalvesvaz99@gmail.com</a>
+            </div>
+            <div>
+                <strong>Telefone:</strong> (42) 991110763
+            </div>
+            <div>
+                <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/guilhermegonzalezvaz" target="_blank">linkedin.com/in/guilhermegonzalezvaz</a>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
